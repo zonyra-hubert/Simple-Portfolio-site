@@ -60,7 +60,7 @@ export const faqs = [
   },
   {
     q: "What projects has Hubert Zonyra built?",
-    a: "His projects include the CESA app, a mobile app and admin panel for a Civil Engineering Students Association built with React Native, Expo, Express and Firestore; AgroMarket, a marketplace connecting farmers, suppliers and buyers in Ghana; hubstore, an e-commerce platform with Stripe checkout; sakai watch, a Telegram bot that sends University of Ghana Sakai alerts; and a Model Context Protocol (MCP) server that lets AI assistants work with Sakai.",
+    a: "His projects include the CESA app, a mobile app and admin panel for the Civil Engineering Students Association at Kumasi Technical University (KsTU) built with React Native, Expo, Express and Firestore; AgroMarket, a marketplace connecting farmers, suppliers and buyers in Ghana; hubstore, an e-commerce platform with Stripe checkout; sakai watch, a Telegram bot that sends University of Ghana Sakai alerts; and a Model Context Protocol (MCP) server that lets AI assistants work with Sakai.",
   },
   {
     q: "Where is Hubert Zonyra based?",

@@ -14,7 +14,7 @@
 - Tools: Git, GitHub, Docker, Vercel, Railway, Linux, Jira, Linear, Plane, VS Code.
 
 ## Projects
-- CESA app: department app for a Civil Engineering Students Association. An Expo / React Native app for students (timetable, course registration with offline OCR, news, push notifications, file sharing) and a React admin panel for staff, on an Express and Firestore API, with encrypted PIN sign-in, role-based access, audit logging and Ghana Data Protection Act features.
+- CESA app: department app for the Civil Engineering Students Association at Kumasi Technical University (KsTU). An Expo / React Native app for students (timetable, course registration with offline OCR, news, push notifications, file sharing) and a React admin panel for staff, on an Express and Firestore API, with encrypted PIN sign-in, role-based access, audit logging and Ghana Data Protection Act features.
 - AgroMarket: full-stack marketplace connecting farmers, suppliers and buyers in Ghana (JWT auth, role-based access, Paystack, Cloudinary). https://agricultural-marketplace-nu.vercel.app/
 - hubstore: e-commerce platform with Stripe checkout, Algolia search, NextAuth v5, Zustand and an admin dashboard.
 - sakai watch: Telegram bot that monitors University of Ghana Sakai via GitHub Actions and sends alerts for announcements, assignments, grades, quizzes, files and deadlines.
