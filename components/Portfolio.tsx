@@ -23,6 +23,16 @@ interface Project {
 
 const projects: Project[] = [
   {
+    id: "cesa",
+    title: "CESA app.",
+    tags: "full-stack · mobile",
+    description:
+      "Department app for a Civil Engineering Students Association: an Expo / React Native app for students (timetable, course registration with offline OCR, news, push alerts, file sharing) and a React admin panel for staff, on Express and Firestore, with encrypted PIN sign-in and Ghana data-protection features.",
+    category: "full-stack",
+    backdrop:
+      "bg-[radial-gradient(circle_at_30%_25%,#9daee8,transparent_40%),radial-gradient(circle_at_75%_80%,#344a9c,transparent_55%),linear-gradient(160deg,#1d2a5e,#0a1030)]",
+  },
+  {
     id: "agromarket",
     title: "AgroMarket",
     tags: "full-stack · payments",
