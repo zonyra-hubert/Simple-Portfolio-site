@@ -39,6 +39,7 @@ const projects: Project[] = [
     description:
       "Acoustic modem in the browser: sends text, links and Wi-Fi logins between nearby devices as 4-FSK sound, with no server or network. Hand-written DSP in an AudioWorklet (chirp sync, Goertzel detection, Hamming(7,4) with CRC-16); sound pairs the devices, then files go over encrypted local WebRTC.",
     category: "frontend",
+    codeUrl: "https://github.com/zonyra-hubert/acoustic-modem",
     backdrop:
       "bg-[repeating-radial-gradient(circle_at_50%_50%,rgba(56,189,248,0.22)_0_2px,transparent_2px_18px),radial-gradient(circle_at_50%_50%,#0e4a63,#04131c_75%)]",
   },
