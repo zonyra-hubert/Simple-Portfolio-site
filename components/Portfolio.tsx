@@ -33,6 +33,27 @@ const projects: Project[] = [
       "bg-[radial-gradient(circle_at_30%_25%,#9daee8,transparent_40%),radial-gradient(circle_at_75%_80%,#344a9c,transparent_55%),linear-gradient(160deg,#1d2a5e,#0a1030)]",
   },
   {
+    id: "earshot",
+    title: "earshot.",
+    tags: "frontend · dsp · webrtc",
+    description:
+      "Acoustic modem in the browser: sends text, links and Wi-Fi logins between nearby devices as 4-FSK sound, with no server or network. Hand-written DSP in an AudioWorklet (chirp sync, Goertzel detection, Hamming(7,4) with CRC-16); sound pairs the devices, then files go over encrypted local WebRTC.",
+    category: "frontend",
+    backdrop:
+      "bg-[repeating-radial-gradient(circle_at_50%_50%,rgba(56,189,248,0.22)_0_2px,transparent_2px_18px),radial-gradient(circle_at_50%_50%,#0e4a63,#04131c_75%)]",
+  },
+  {
+    id: "tab-audio-mixer",
+    title: "tab audio mixer.",
+    tags: "frontend · chrome extension",
+    description:
+      "Manifest V3 Chrome extension that gives every tab its own volume (up to 300%), EQ, night-mode compression and output devices, and turns other tabs down while someone speaks in Meet, Zoom or Teams. React, TypeScript and the Web Audio API.",
+    category: "frontend",
+    codeUrl: "https://github.com/zonyra-hubert/tab-audio-mixer",
+    backdrop:
+      "bg-[repeating-linear-gradient(90deg,transparent_0_14px,rgba(250,204,21,0.28)_14px_18px,transparent_18px_30px),linear-gradient(0deg,#3b2a05,transparent_70%),radial-gradient(circle_at_50%_40%,#5a3d0a,#140d02_75%)]",
+  },
+  {
     id: "agromarket",
     title: "AgroMarket",
     tags: "full-stack · payments",
