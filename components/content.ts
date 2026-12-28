@@ -11,7 +11,7 @@ export const profile = {
 
 export const socials = {
   github: "https://github.com/zonyra-hubert",
-  linkedin: "https://linkedin.com/in/zonyra-hubert",
+  linkedin: "https://gh.linkedin.com/in/zonyra-hubert-05329b305",
   x: "https://twitter.com/ZonyraHubert",
 };
 
