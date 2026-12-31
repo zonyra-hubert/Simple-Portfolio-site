@@ -46,9 +46,9 @@ const projects: Project[] = [
   {
     id: "tab-audio-mixer",
     title: "tab audio mixer.",
-    tags: "frontend · chrome extension",
+    tags: "chrome extension · ubuntu app",
     description:
-      "Manifest V3 Chrome extension that gives every tab its own volume (up to 300%), EQ, night-mode compression and output devices, and turns other tabs down while someone speaks in Meet, Zoom or Teams. React, TypeScript and the Web Audio API.",
+      "Gives every browser tab, or every app on Ubuntu, its own volume (up to 300%), EQ, night-mode compression and output devices, and turns the others down while someone speaks in a call. A Chrome extension in React, TypeScript and Web Audio, and a desktop app with a C audio engine on PipeWire and a GTK 4 window in Python.",
     category: "frontend",
     codeUrl: "https://github.com/zonyra-hubert/tab-audio-mixer",
     backdrop:
