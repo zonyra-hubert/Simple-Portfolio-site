@@ -83,6 +83,7 @@ const projects: Project[] = [
     description:
       "Telegram bot that checks University of Ghana Sakai every 30 minutes via GitHub Actions — alerts for announcements, assignments, grades, quizzes and files, due-date reminders, a Monday digest, and /due, /status commands.",
     category: "automation",
+    liveUrl: "https://t.me/Sakaimcpbot",
     backdrop:
       "bg-[radial-gradient(circle_at_70%_25%,#37aee2,transparent_45%),radial-gradient(circle_at_20%_90%,#1e5f99,transparent_55%),linear-gradient(160deg,#0d2a45,#06121f)]",
   },
@@ -93,6 +94,7 @@ const projects: Project[] = [
     description:
       "TypeScript Model Context Protocol server that lets AI assistants read Sakai courses, assignments, announcements, calendars and files, and submit assignments with explicit confirmation. Quizzes are read-only by design.",
     category: "automation",
+    liveUrl: "https://sakai-ug.zonyra.workers.dev/",
     backdrop:
       "bg-[repeating-linear-gradient(0deg,rgba(217,119,87,0.18)_0_1px,transparent_1px_22px),repeating-linear-gradient(90deg,rgba(217,119,87,0.18)_0_1px,transparent_1px_22px),radial-gradient(circle_at_50%_45%,#5a2a1c,#140a07_75%)]",
   },
